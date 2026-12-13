@@ -1,5 +1,5 @@
 
-<h1 align="center">🌌 Jogo Snake no Espaço 🌌</h1>
+<h1 align="center">🌌 Jogo da Cobrinha no Espaço 🌌</h1>
 
 <p align="center">Uma versão cósmica do clássico jogo da cobrinha, feita em C# com WPF e Console!</p>
 
@@ -7,13 +7,13 @@
 
 ## 🚀 Como jogar
 
-- 🕹️ Use as setas do teclado para controlar a cobra.
-- 🍎 Coma a comida para crescer.
-- 💥 Evite colidir com as paredes e consigo mesmo.
+- Use as setas do teclado para controlar a cobra.
+- Coma a comida para crescer.
+- Evite colidir com as paredes e consigo mesmo.
 
 ---
 
-## 🌟 Prints do Jogo
+## Prints do Jogo
 
 <p align="center">
   <img src="Images/Snake-1.png" alt="Tela inicial do jogo" width="800"/>
@@ -31,10 +31,10 @@
 
 ---
 
-## 🧪 Tecnologias usadas
+## Tecnologias usadas
 
-- 🧠 **Linguagem:** C#
-- 💻 **Interface:** Console e WPF
+- **Linguagem:** C#
+- **Interface:** Console e WPF
 
 ---
 
