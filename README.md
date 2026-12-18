@@ -1,4 +1,4 @@
-<h1 align="center">🌌 Space Snake Game 🌌</h1>
+<h1 align="center">🐍 Space Snake Game ✨</h1>
 
 <p align="center">
   A cosmic version of the classic Snake game, built in C# with WPF and Console!
