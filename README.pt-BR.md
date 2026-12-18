@@ -1,4 +1,4 @@
-<h1 align="center">🐍 Jogo da Cobrinha no Espaço 🌌</h1>
+<h1 align="center">🌌 Jogo da Cobrinha no Espaço 🌌</h1>
 
 <p align="center">
   Uma versão cósmica do clássico jogo da cobrinha, feita em C# com WPF e Console!
