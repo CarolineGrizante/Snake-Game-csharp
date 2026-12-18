@@ -18,7 +18,7 @@
 
 ---
 
-## Screenshots & Gameplay
+## Screenshots and Gameplay
 
 <p align="center">
   <img src="Images/Snake-1.png" alt="Game start screen" width="800"/>
